@@ -1,0 +1,2400 @@
+<!doctype html>
+<html lang="id" class="scroll-smooth">
+  <head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aura Nursyafa</title>
+
+  <!-- Favicon (ikon di tab browser) -->
+  <link rel="icon" type="image/jpeg" href="src/Kawaii Panda Construction Avatar.png" />
+  <link rel="apple-touch-icon" href="src/aura.jpeg" />
+
+  <meta
+    name="description"
+    content="Building Intelligent Automation for Modern Businesses. Portfolio Software Engineering, AI Workflow Automation, dan Custom AI Agents dengan gaya Neubrutalism."
+  />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Space Grotesk (Bold Geometric Neo-Brutalist), Plus Jakarta Sans (Clean Body), Space Mono (Tech Code) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Space+Grotesk:wght@600;700&family=Space+Mono:wght@400;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Font Awesome Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+
+  <script src="js/tailwind-config.js"></script>
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts: Space Grotesk (Bold Geometric Neo-Brutalist), Plus Jakarta Sans (Clean Body), Space Mono (Tech Code) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Space+Grotesk:wght@600;700&family=Space+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <script src="js/tailwind-config.js"></script>
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body
+    class="bg-grid-paper font-sans antialiased selection:bg-neo-yellow selection:text-neo-black overflow-x-hidden"
+  >
+    <!-- =====================================================================
+         NAVIGATION BAR (Thick Black Bottom Border & Tactile Neo-Buttons)
+    ====================================================================== -->
+    <header class="sticky top-0 z-50 bg-neo-white border-b-4 border-neo-black">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <nav class="flex items-center justify-between h-16 md:h-20">
+          <!-- Brand Monogram -->
+          <a href="#" class="flex items-center gap-3 group">
+            <span
+              class="w-10 h-10 bg-neo-pink border-3 border-neo-black shadow-neo-sm font-display font-bold text-xl flex items-center justify-center rounded-lg group-hover:bg-neo-lime transition-colors"
+              >A</span
+            >
+            <span
+              class="font-display font-bold tracking-tight text-base md:text-lg uppercase"
+              >Aura Nursyafa</span
+            >
+          </a>
+
+          <!-- Desktop Links -->
+          <div
+            class="hidden md:flex items-center space-x-2 text-xs font-extrabold uppercase tracking-wider"
+          >
+            <a
+              href="#work"
+              class="px-3 py-2 rounded-lg border-2 border-transparent hover:border-neo-black hover:bg-neo-yellow transition-all"
+              >Work</a
+            >
+            <a
+              href="#services"
+              class="px-3 py-2 rounded-lg border-2 border-transparent hover:border-neo-black hover:bg-neo-lime transition-all"
+              >Services</a
+            >
+            <a
+              href="#case-studies"
+              class="px-3 py-2 rounded-lg border-2 border-transparent hover:border-neo-black hover:bg-neo-cyan transition-all"
+              >Case Studies</a
+            >
+            <a
+              href="#testimonials"
+              class="px-3 py-2 rounded-lg border-2 border-transparent hover:border-neo-black hover:bg-neo-pink transition-all"
+              >Testimonials</a
+            >
+            <a
+              href="#about"
+              class="px-3 py-2 rounded-lg border-2 border-transparent hover:border-neo-black hover:bg-neo-yellow transition-all"
+              >About</a
+            >
+          </div>
+
+          <!-- Header CTA & Mobile Menu Toggle -->
+          <div class="flex items-center gap-3">
+            <button
+              type="button"
+              data-lang-toggle
+              aria-label="Switch language"
+              class="neo-btn flex items-center gap-1 bg-neo-white p-1.5 rounded-xl text-xs font-extrabold uppercase tracking-wider cursor-pointer"
+            >
+              <span
+                data-lang-opt="id"
+                class="px-2 py-1 rounded-lg bg-neo-black text-neo-yellow"
+                >ID</span
+              >
+              <span data-lang-opt="en" class="px-2 py-1 rounded-lg">EN</span>
+            </button>
+            <a
+              href="#contact"
+              class="neo-btn bg-neo-lime text-neo-black px-5 py-2.5 rounded-xl text-xs font-extrabold uppercase tracking-wider"
+            >
+              Hire Me ↗
+            </a>
+            <button
+              id="mobile-menu-btn"
+              aria-label="Toggle Menu"
+              class="md:hidden neo-btn bg-neo-yellow p-2.5 rounded-xl text-neo-black"
+            >
+              <i class="fas fa-bars text-lg"></i>
+            </button>
+          </div>
+        </nav>
+      </div>
+
+      <!-- Mobile Dropdown Navigation -->
+      <div
+        id="mobile-menu"
+        class="hidden md:hidden bg-neo-white border-t-4 border-neo-black px-6 py-6 space-y-3"
+      >
+        <a
+          href="#work"
+          class="block px-4 py-2.5 rounded-xl border-2 border-neo-black bg-neo-bg font-extrabold text-sm uppercase tracking-wider hover:bg-neo-yellow"
+          >Selected Work</a
+        >
+        <a
+          href="#services"
+          class="block px-4 py-2.5 rounded-xl border-2 border-neo-black bg-neo-bg font-extrabold text-sm uppercase tracking-wider hover:bg-neo-lime"
+          >Services</a
+        >
+        <a
+          href="#case-studies"
+          class="block px-4 py-2.5 rounded-xl border-2 border-neo-black bg-neo-bg font-extrabold text-sm uppercase tracking-wider hover:bg-neo-cyan"
+          >Case Studies</a
+        >
+        <a
+          href="#testimonials"
+          class="block px-4 py-2.5 rounded-xl border-2 border-neo-black bg-neo-bg font-extrabold text-sm uppercase tracking-wider hover:bg-neo-pink"
+          >Testimonials</a
+        >
+        <a
+          href="#about"
+          class="block px-4 py-2.5 rounded-xl border-2 border-neo-black bg-neo-bg font-extrabold text-sm uppercase tracking-wider hover:bg-neo-yellow"
+          >About Me</a
+        >
+        <a
+          href="#contact"
+          class="block w-full text-center neo-btn bg-neo-pink text-neo-black py-3 rounded-xl font-extrabold uppercase tracking-wider text-sm mt-2"
+          >Let's Discuss Your Project</a
+        >
+      </div>
+    </header>
+
+    <!-- =====================================================================
+         1. HERO SECTION (High Contrast Neubrutalist Grid + Hard Shadows)
+    ====================================================================== -->
+    <section
+      class="relative bg-grid-paper border-b-4 border-neo-black pt-10 pb-16 md:pt-16 md:pb-24 overflow-hidden"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+        <!-- Top Status & Retro-Pop Pill Tag -->
+        <div class="flex flex-wrap items-center gap-3 mb-6">
+          <span
+            class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-neo-lime border-3 border-neo-black shadow-neo-sm text-xs font-extrabold uppercase tracking-wider"
+          >
+            <span
+              class="w-2.5 h-2.5 rounded-full bg-neo-black animate-ping"
+            ></span>
+            Available for Q4 Automation &amp; Dev Projects
+          </span>
+          <span
+            class="inline-block px-4 py-1.5 rounded-full bg-neo-yellow border-3 border-neo-black shadow-neo-sm font-mono text-xs font-bold uppercase -rotate-1"
+          >
+            AI &amp; Full-Stack Engineer
+          </span>
+        </div>
+
+        <!-- Asymmetric Editorial & Neubrutalist Grid -->
+        <div
+          class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center"
+        >
+          <!-- Left Value Proposition Card -->
+          <div
+            class="lg:col-span-7 bg-neo-white p-6 sm:p-10 rounded-3xl border-4 border-neo-black shadow-neo-lg"
+          >
+            <div
+              class="inline-block bg-neo-pink border-2 border-neo-black px-3 py-1 rounded-lg font-mono text-xs font-bold uppercase mb-4 shadow-neo-sm"
+            >
+              AUTOMATION PORTFOLIO
+            </div>
+
+            <h1
+              class="font-display text-4xl sm:text-5xl md:text-6xl font-bold text-neo-black tracking-tight leading-[1.05] mb-6"
+            >
+              Building
+              <span
+                class="bg-neo-yellow px-2 border-2 border-neo-black rounded-lg inline-block -rotate-1"
+                >Intelligent</span
+              >
+              Automation for Modern Businesses.
+            </h1>
+
+            <p
+              class="text-neutral-800 text-base sm:text-lg font-medium leading-relaxed mb-8"
+            >
+              Saya membantu pekerjaan manual yang menguras waktu tim Anda
+              menjadi sistem yang jalan sendiri. Mulai dari web app custom, AI
+              agent yang membalas chat, sampai workflow yang memproses dokumen
+              otomatis, semua dibuat supaya tim Anda fokus pada hal yang
+              benar-benar penting.
+              <span
+                class="bg-neo-lime px-1.5 py-0.5 border border-neo-black rounded font-bold"
+                >Custom Software, AI Agents, &amp; Automated Workflows</span
+              >
+              yang bekerja 24/7 tanpa human error.
+            </p>
+
+            <!-- Tactile Neubrutalist CTAs -->
+            <div
+              class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4"
+            >
+              <a
+                href="#work"
+                class="neo-btn bg-neo-pink text-neo-black px-7 py-4 rounded-2xl font-extrabold text-sm uppercase tracking-wider inline-flex items-center justify-center gap-2"
+              >
+                <span>View My Work</span>
+                <i class="fas fa-arrow-down"></i>
+              </a>
+              <a
+                href="#contact"
+                class="neo-btn bg-neo-yellow text-neo-black px-7 py-4 rounded-2xl font-extrabold text-sm uppercase tracking-wider inline-flex items-center justify-center gap-2"
+              >
+                <span>Hire Me Now</span>
+                <i class="fas fa-bolt"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Portrait Card with Hard Pink/Lime Shadows -->
+          <div class="lg:col-span-5 flex flex-col items-center lg:items-end">
+            <div class="relative w-full max-w-sm">
+              <!-- Decorative Sticker Badge -->
+              <div
+                class="absolute -top-4 -left-4 z-20 bg-neo-yellow border-3 border-neo-black shadow-neo-sm px-3.5 py-1.5 rounded-xl font-display font-bold text-xs uppercase -rotate-6"
+              >
+                ⚡ Zero Manual Bottleneck
+              </div>
+
+              <!-- Portrait Frame -->
+              <div
+                class="relative rounded-3xl overflow-hidden border-4 border-neo-black bg-neo-pink shadow-neo-lg aspect-[4/4.2]"
+              >
+                <img
+                  src="src/aura.jpeg"
+                  onerror="
+                    this.src =
+                      'https://placehold.co/600x650/FF85B3/0A0A0A?text=Aura+Nursyafa'
+                  "
+                  alt="Aura Nursyafa - AI Automation & Full-Stack Developer"
+                  class="w-full h-full object-cover object-top"
+                />
+
+                <!-- Floating Workflow Status Box -->
+                <div
+                  class="absolute bottom-4 left-4 right-4 bg-neo-white text-neo-black p-3.5 rounded-2xl border-3 border-neo-black shadow-neo-sm"
+                >
+                  <div class="flex items-center justify-between text-xs mb-1">
+                    <span
+                      class="bg-neo-lime border border-neo-black px-2 py-0.5 rounded font-extrabold uppercase"
+                      >Aura Nursyafa</span
+                    >
+                    <span class="font-mono font-bold">● 99.8% Uptime</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Social Bar with Hard Shadows -->
+              <div
+                class="flex items-center justify-between mt-5 bg-neo-white border-3 border-neo-black shadow-neo p-3 rounded-2xl"
+              >
+                <span class="font-mono text-xs font-bold uppercase pl-2"
+                  >Connect With Me</span
+                >
+                <div class="flex items-center gap-2.5">
+                  <a
+                    href="https://github.com/auraansfa"
+                    target="_blank"
+                    rel="noopener"
+                    aria-label="GitHub"
+                    class="neo-btn w-10 h-10 rounded-xl bg-neo-yellow flex items-center justify-center text-neo-black"
+                  >
+                    <i class="fab fa-github text-lg"></i>
+                  </a>
+                  <a
+                    href="https://www.linkedin.com/in/aura-nursyafa"
+                    target="_blank"
+                    rel="noopener"
+                    aria-label="LinkedIn"
+                    class="neo-btn w-10 h-10 rounded-xl bg-neo-cyan flex items-center justify-center text-neo-black"
+                  >
+                    <i class="fab fa-linkedin-in text-lg"></i>
+                  </a>
+                  <a
+                    href="https://mail.google.com/mail/?view=cm&fs=1&to=auraansfa07@gmail.com&su=Inquiry%20Project"
+                    target="_blank"
+                    rel="noopener"
+                    aria-label="Email"
+                    class="neo-btn w-10 h-10 rounded-xl bg-neo-pink flex items-center justify-center text-neo-black"
+                  >
+                    <i class="fas fa-envelope text-base"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         2 & 3. MODULAR SPLIT SECTION: "WHO AM I" & "EDUCATION + WHY WORK WITH ME"
+    ====================================================================== -->
+    <section class="border-b-4 border-neo-black">
+      <div class="grid grid-cols-1 lg:grid-cols-12">
+        <!-- LEFT MODULE: ABOUT ME ("WHO AM I" - Dark Grid Block with Neon Accents) -->
+        <div
+          id="about"
+          class="lg:col-span-5 bg-grid-dark text-white p-8 sm:p-12 lg:p-14 border-b-4 lg:border-b-0 lg:border-r-4 border-neo-black flex flex-col justify-between reveal"
+        >
+          <div>
+            <span
+              class="inline-block px-3 py-1 rounded-lg bg-neo-yellow text-neo-black border-2 border-neo-black font-mono text-xs font-bold uppercase mb-3"
+              >Profile &amp; Background</span
+            >
+            <h2
+              class="font-display text-5xl sm:text-6xl font-bold text-neo-pink uppercase tracking-tight mb-6"
+            >
+              WHO AM I
+            </h2>
+
+            <p class="text-white text-base font-medium leading-relaxed mb-4">
+              Halo, saya
+              <span
+                class="bg-neo-pink text-neo-black px-1.5 py-0.5 rounded font-extrabold"
+                >Aura Nursyafa!</span
+              >
+              Saya seorang Full-Stack Programmer dan AI Automation Engineer
+              Specialist yang senang membangun AI workflow, AI agent, serta
+              membangun web.
+            </p>
+            <p class="text-neutral-300 text-sm leading-relaxed mb-8">
+              Semua berawal dari rasa penasaran: saya mulai dengan membuat AI
+              workflow kecil untuk menyelesaikan masalah sehari-hari. Lama-lama
+              saya sadar, workflow yang sama bisa membantu pekerjaan bisnis yang
+              jauh lebih besar di perusahaan maupun instansi. Dan ternyata
+              banyak sekali bisnis yang masih kewalahan dengan hal-hal berulang.
+              Tim mereka bisa menghabiskan berjam-jam, bahkan berhari-hari,
+              hanya untuk menyalin data dari satu tempat ke tempat lain,
+              membalas pertanyaan chat yang itu-itu saja, atau memproses dokumen
+              satu per satu secara manual. Di situlah saya ingin hadir. Dengan
+              keahlian di AI automation dan pengembangan web, saya membantu
+              mengubah pekerjaan melelahkan itu menjadi proses yang berjalan
+              otomatis, supaya tim Anda bisa fokus pada hal yang benar-benar
+              penting.
+            </p>
+
+            <!-- EXPERIENCE TIMELINE -->
+            <div class="mt-12">
+              <h2
+                class="font-display text-5xl sm:text-6xl font-bold text-neo-pink uppercase tracking-tight mb-6"
+              >
+                PENGALAMAN
+              </h2>
+
+              <div class="relative border-l-4 border-neo-white ml-3 space-y-8">
+                <!-- Pengalaman 1 -->
+                <div class="relative pl-8">
+                  <span
+                    class="absolute -left-[14px] top-5 w-6 h-6 bg-neo-pink border-3 border-neo-black rounded-md"
+                  ></span>
+                  <div
+                    class="bg-neo-white text-neo-black p-5 rounded-2xl border-3 border-neo-black shadow-neo-pink"
+                  >
+                    <span
+                      class="inline-block px-2.5 py-1 rounded-lg bg-neo-yellow border-2 border-neo-black font-mono text-[11px] font-bold uppercase mb-2"
+                      >Juli 2026 – Okt 2026</span
+                    >
+                    <h3 class="font-display font-bold text-xl">
+                      Praktik Kerja Lapangan (PKL)
+                    </h3>
+                    <p class="font-extrabold text-sm text-neutral-700 mb-2">
+                      PT PLN (Persero) ULP Leuwiliang
+                    </p>
+                    <ul
+                      class="text-xs font-medium text-neutral-800 leading-relaxed list-disc pl-4 space-y-1"
+                    >
+                      <li>
+                        Membangun SIMONAGA, aplikasi web monitoring gardu
+                        distribusi.
+                      </li>
+                      <li>
+                        Membuat workflow n8n untuk pengolahan dokumen
+                        pengarsipan berbasis OCR dan AI Agent.
+                      </li>
+                      <li>
+                        Membantu di bagian pengarsipan serta ikut serta langsung
+                        di lapangan.
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+
+                <!-- Pengalaman 2 -->
+                <div class="relative pl-8">
+                  <span
+                    class="absolute -left-[14px] top-5 w-6 h-6 bg-neo-lime border-3 border-neo-black rounded-md"
+                  ></span>
+                  <div
+                    class="bg-neo-white text-neo-black p-5 rounded-2xl border-3 border-neo-black shadow-neo-lime"
+                  >
+                    <span
+                      class="inline-block px-2.5 py-1 rounded-lg bg-neo-cyan border-2 border-neo-black font-mono text-[11px] font-bold uppercase mb-2"
+                      >Mei 2025 – Okt 2025</span
+                    >
+                    <h3 class="font-display font-bold text-xl">
+                      Customer Support, Divisi Ekspor
+                    </h3>
+                    <p class="font-extrabold text-sm text-neutral-700 mb-2">
+                      Vieny Export Community &amp; Komunitas Eksportir Muda
+                    </p>
+                    <ul
+                      class="text-xs font-medium text-neutral-800 leading-relaxed list-disc pl-4 space-y-1"
+                    >
+                      <li>
+                        Memberikan solusi awal yang sesuai kebutuhan tiap klien
+                        serta berkomunikasi dan bernegosiasi dengan baik.
+                      </li>
+                      <li>
+                        Membantu 50+ calon eksportir memahami proses ekspor
+                        hingga persiapan dokumen.
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+
+                <!-- Pengalaman 3 -->
+                <div class="relative pl-8">
+                  <span
+                    class="absolute -left-[14px] top-5 w-6 h-6 bg-neo-yellow border-3 border-neo-black rounded-md"
+                  ></span>
+                  <div
+                    class="bg-neo-white text-neo-black p-5 rounded-2xl border-3 border-neo-black shadow-neo-yellow"
+                  >
+                    <span
+                      class="inline-block px-2.5 py-1 rounded-lg bg-neo-pink border-2 border-neo-black font-mono text-[11px] font-bold uppercase mb-2"
+                      >Mei 2025 – Sekarang</span
+                    >
+                    <h3 class="font-display font-bold text-xl">
+                      AI Automation Developer (Freelance)
+                    </h3>
+                    <p class="font-extrabold text-sm text-neutral-700 mb-2">
+                      Indonesia
+                    </p>
+                    <ul
+                      class="text-xs font-medium text-neutral-800 leading-relaxed list-disc pl-4 space-y-1"
+                    >
+                      <li>
+                        Membangun otomatisasi n8n yang menghubungkan LLM
+                        (ChatGPT, Claude, OpenRouter) dengan Google Workspace,
+                        Gmail, dan Telegram.
+                      </li>
+                      <li>
+                        Mengembangkan REST API dan aplikasi web (JavaScript,
+                        PostgreSQL, HTML/CSS/JS).
+                      </li>
+                      <li>
+                        Mengerjakan proyek client dari identifikasi masalah
+                        hingga solusi berjalan dengan baik.
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bottom Action -->
+          <div
+            class="mt-10 pt-5 border-t-2 border-neutral-800 flex items-center justify-between"
+          >
+            <a
+              href="#contact"
+              class="neo-btn bg-neo-pink text-neo-black px-4 py-2 rounded-xl text-xs font-extrabold uppercase"
+            >
+              Request CV →
+            </a>
+          </div>
+        </div>
+
+        <!-- RIGHT MODULE: PENDIDIKAN & SERTIFIKASI (atas) + WHY WORK WITH ME (bawah) -->
+        <div
+          class="lg:col-span-7 bg-grid-paper p-8 sm:p-12 lg:p-14 flex flex-col reveal"
+        >
+          <!-- MY SKILL -->
+          <div class="mb-14">
+            <h2
+              class="font-display text-4xl sm:text-5xl font-bold text-neo-black uppercase tracking-tight mb-6"
+            >
+              MY SKILL
+            </h2>
+            <div class="flex flex-wrap gap-2">
+              <span
+                class="px-3 py-1.5 bg-neo-pink text-neo-black border-2 border-neo-black rounded-xl text-xs font-extrabold"
+                >AI Workflow &amp; AI Agent</span
+              >
+              <span
+                class="px-3 py-1.5 bg-neo-yellow text-neo-black border-2 border-neo-black rounded-xl text-xs font-extrabold"
+                >Postman &amp; Docker</span
+              >
+              <span
+                class="px-3 py-1.5 bg-neo-lime text-neo-black border-2 border-neo-black rounded-xl text-xs font-extrabold"
+                >n8n &amp; Make</span
+              >
+              <span
+                class="px-3 py-1.5 bg-neo-cyan text-neo-black border-2 border-neo-black rounded-xl text-xs font-extrabold"
+                >Python &amp; Langflow</span
+              >
+              <span
+                class="px-3 py-1.5 bg-neo-pink text-neo-black border-2 border-neo-black rounded-xl text-xs font-extrabold"
+                >API Architecture</span
+              >
+              <span
+                class="px-3 py-1.5 bg-neo-yellow text-neo-black border-2 border-neo-black rounded-xl text-xs font-extrabold"
+                >LangChain / RAG</span
+              >
+              <span
+                class="px-3 py-1.5 bg-neo-lime text-neo-black border-2 border-neo-black rounded-xl text-xs font-extrabold"
+                >SQL &amp; PostgreSQL</span
+              >
+              <span
+                class="px-3 py-1.5 bg-neo-cyan text-neo-black border-2 border-neo-black rounded-xl text-xs font-extrabold"
+                >Dasar Web: HTML, CSS, JavaScript</span
+              >
+              <span
+                class="px-3 py-1.5 bg-neo-pink text-neo-black border-2 border-neo-black rounded-xl text-xs font-extrabold"
+                >DevOps / Cloud</span
+              >
+              <span
+                class="px-3 py-1.5 bg-neo-yellow text-neo-black border-2 border-neo-black rounded-xl text-xs font-extrabold"
+                >LLMs</span
+              >
+              <span
+                class="px-3 py-1.5 bg-neo-lime text-neo-black border-2 border-neo-black rounded-xl text-xs font-extrabold"
+                >Networking &amp; Diskusi</span
+              >
+            </div>
+          </div>
+
+          <!-- PENDIDIKAN & SERTIFIKASI -->
+          <div id="education">
+            <div class="mb-6">
+              <span
+                class="inline-block px-3 py-1 rounded-lg bg-neo-cyan border-2 border-neo-black font-mono text-xs font-bold uppercase mb-2 shadow-neo-sm"
+                >Education &amp; Credentials</span
+              >
+              <h2
+                class="font-display text-4xl sm:text-5xl font-bold text-neo-black uppercase tracking-tight"
+              >
+                PENDIDIKAN &amp; SERTIFIKASI
+              </h2>
+            </div>
+
+            <!-- Pendidikan -->
+            <div
+              class="neo-card p-5 rounded-2xl bg-neo-white flex items-start gap-4 mb-5"
+            >
+              <span
+                class="w-14 h-14 rounded-xl bg-neo-white border-3 border-neo-black shadow-neo-sm flex items-center justify-center shrink-0 overflow-hidden"
+              >
+                <img
+                  src="src/SMAKOM.png"
+                  onerror="
+                    this.src =
+                      'https://placehold.co/120x120/FFE600/0A0A0A?text=SMK'
+                  "
+                  alt="Logo SMK Komputer Indonesia"
+                  loading="lazy"
+                  class="w-full h-full object-contain p-1"
+                />
+              </span>
+              <div class="flex-1">
+                <span
+                  class="inline-block px-2.5 py-1 rounded-lg bg-neo-pink border-2 border-neo-black font-mono text-[11px] font-bold uppercase mb-2"
+                  >2024 – Sekarang</span
+                >
+                <h3 class="font-display font-bold text-xl">
+                  TKJ "Teknik Komputer dan Jaringan"
+                </h3>
+                <p class="font-extrabold text-sm text-neutral-700 mb-2">
+                  SMK KOMPUTER INDONESIA
+                </p>
+              </div>
+            </div>
+
+            <!-- Sertifikasi -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div class="neo-card p-5 rounded-2xl bg-neo-white">
+                <div class="flex items-center justify-between mb-3">
+                  <span
+                    class="w-10 h-10 rounded-xl bg-neo-lime border-3 border-neo-black shadow-neo-sm text-neo-black flex items-center justify-center"
+                  >
+                    <i class="fas fa-certificate"></i>
+                  </span>
+                  <span
+                    class="px-2.5 py-1 rounded-lg bg-neo-yellow border-2 border-neo-black font-mono text-xs font-bold"
+                    >2025</span
+                  >
+                </div>
+                <h3 class="font-display font-bold text-lg mb-1">
+                  LLM-Based Tools and Gemini API Integration for Data Scientist
+                </h3>
+                <p class="text-xs font-bold text-neutral-700">
+                  (Hacktiv8 Indonesia, Okt 2025)
+                </p>
+              </div>
+
+              <div class="neo-card p-5 rounded-2xl bg-neo-white">
+                <div class="flex items-center justify-between mb-3">
+                  <span
+                    class="w-10 h-10 rounded-xl bg-neo-pink border-3 border-neo-black shadow-neo-sm text-neo-black flex items-center justify-center"
+                  >
+                    <i class="fas fa-award"></i>
+                  </span>
+                  <span
+                    class="px-2.5 py-1 rounded-lg bg-neo-cyan border-2 border-neo-black font-mono text-xs font-bold"
+                    >2026</span
+                  >
+                </div>
+                <h3 class="font-display font-bold text-lg mb-1">
+                  IBM Certified Intelligent by Design: Build an AI Agent
+                </h3>
+                <p class="text-xs font-bold text-neutral-700">
+                  (IBM, Sep 2026)
+                </p>
+              </div>
+
+              <div class="neo-card p-5 rounded-2xl bg-neo-white">
+                <div class="flex items-center justify-between mb-3">
+                  <span
+                    class="w-10 h-10 rounded-xl bg-neo-cyan border-3 border-neo-black shadow-neo-sm text-neo-black flex items-center justify-center"
+                  >
+                    <i class="fas fa-award"></i>
+                  </span>
+                  <span
+                    class="px-2.5 py-1 rounded-lg bg-neo-cyan border-2 border-neo-black font-mono text-xs font-bold"
+                    >2025</span
+                  >
+                </div>
+                <h3 class="font-display font-bold text-lg mb-1">
+                  BUSINESS DEVELOPMENT
+                </h3>
+                <p class="text-xs font-bold text-neutral-700">
+                  (MySkill, Des 2025)
+                </p>
+              </div>
+
+              <div class="neo-card p-5 rounded-2xl bg-neo-white">
+                <div class="flex items-center justify-between mb-3">
+                  <span
+                    class="w-10 h-10 rounded-xl bg-neo-yellow border-3 border-neo-black shadow-neo-sm text-neo-black flex items-center justify-center"
+                  >
+                    <i class="fas fa-award"></i>
+                  </span>
+                  <span
+                    class="px-2.5 py-1 rounded-lg bg-neo-cyan border-2 border-neo-black font-mono text-xs font-bold"
+                    >2026</span
+                  >
+                </div>
+                <h3 class="font-display font-bold text-lg mb-1">
+                  Blockchain Development with Python
+                </h3>
+                <p class="text-xs font-bold text-neutral-700">
+                  (BISA AI Academy)
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- WHY WORK WITH ME (Dark Grid Card + Stacked Colorful Neubrutalist Badges) -->
+          <div
+            class="mt-14 bg-grid-dark text-white p-8 sm:p-10 rounded-3xl border-4 border-neo-black shadow-neo-lg"
+          >
+            <span
+              class="inline-block px-3 py-1 rounded-lg bg-neo-cyan text-neo-black border-2 border-neo-black font-mono text-xs font-bold uppercase mb-3"
+              >Value Proposition</span
+            >
+            <h2
+              class="font-display text-5xl sm:text-6xl font-bold text-neo-yellow uppercase tracking-tight mb-4"
+            >
+              WHY WORK WITH ME
+            </h2>
+            <p class="text-neutral-300 text-sm leading-relaxed mb-8">
+              Bukan sekadar menyambungkan tools no-code, saya membangun sistem
+              dengan standar software engineering yang aman, terdokumentasi, dan
+              mudah dikembangkan.
+            </p>
+
+            <!-- Stacked Neubrutalist Pill Badges -->
+            <div class="space-y-4">
+              <div
+                class="bg-neo-white text-neo-black px-5 py-3.5 rounded-2xl border-3 border-neo-black shadow-neo-pink flex items-center justify-between"
+              >
+                <span class="font-extrabold text-sm"
+                  >01. Custom-Engineered Solutions</span
+                >
+                <span
+                  class="text-xs font-mono bg-neo-pink border-2 border-neo-black px-2.5 py-0.5 rounded-lg font-bold"
+                  >Tailored</span
+                >
+              </div>
+              <div
+                class="bg-neo-white text-neo-black px-5 py-3.5 rounded-2xl border-3 border-neo-black shadow-neo-lime flex items-center justify-between"
+              >
+                <span class="font-extrabold text-sm"
+                  >02. High-Efficiency Workflows</span
+                >
+                <span
+                  class="text-xs font-mono bg-neo-lime border-2 border-neo-black px-2.5 py-0.5 rounded-lg font-bold"
+                  >Lean</span
+                >
+              </div>
+              <div
+                class="bg-neo-white text-neo-black px-5 py-3.5 rounded-2xl border-3 border-neo-black shadow-neo-yellow flex items-center justify-between"
+              >
+                <span class="font-extrabold text-sm"
+                  >03. Production-Grade AI Agents</span
+                >
+                <span
+                  class="text-xs font-mono bg-neo-yellow border-2 border-neo-black px-2.5 py-0.5 rounded-lg font-bold"
+                  >Reliable</span
+                >
+              </div>
+              <div
+                class="bg-neo-white text-neo-black px-5 py-3.5 rounded-2xl border-3 border-neo-black shadow-neo-pink flex items-center justify-between"
+              >
+                <span class="font-extrabold text-sm"
+                  >04. Business-First Problem Solving</span
+                >
+                <span
+                  class="text-xs font-mono bg-neo-cyan border-2 border-neo-black px-2.5 py-0.5 rounded-lg font-bold"
+                  >ROI Focus</span
+                >
+              </div>
+              <div
+                class="bg-neo-white text-neo-black px-5 py-3.5 rounded-2xl border-3 border-neo-black shadow-neo-lime flex items-center justify-between"
+              >
+                <span class="font-extrabold text-sm"
+                  >05. Continuous Monitoring &amp; Support</span
+                >
+                <span
+                  class="text-xs font-mono bg-neo-lime border-2 border-neo-black px-2.5 py-0.5 rounded-lg font-bold"
+                  >24/7 Safe</span
+                >
+              </div>
+            </div>
+
+            <div
+              class="mt-8 p-4 rounded-2xl bg-neutral-900 border-2 border-neo-lime"
+            >
+              <p class="text-xs text-neutral-200">
+                Setiap proyek dilengkapi
+                <strong class="text-neo-lime"
+                  >dokumentasi teknis lengkap, video handover, dan garansi
+                  maintenance 30 hari</strong
+                >
+                setelah sistem live.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         4. SELECTED PROJECTS (Bright Pink Grid Canvas + Thick Black Cards)
+    ====================================================================== -->
+    <section
+      id="work"
+      class="bg-grid-pink py-16 sm:py-24 border-b-4 border-neo-black"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Section Header -->
+        <div
+          class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 reveal"
+        >
+          <div>
+            <span
+              class="inline-block px-3 py-1 rounded-lg bg-neo-yellow border-2 border-neo-black font-mono text-xs font-bold uppercase mb-3 shadow-neo-sm"
+              >Selected Engineering &amp; AI Portfolio</span
+            >
+            <h2
+              class="font-display text-5xl sm:text-7xl font-bold text-neo-black uppercase tracking-tight"
+            >
+              SELECTED WORK
+            </h2>
+          </div>
+          <p
+            class="bg-neo-white border-3 border-neo-black shadow-neo p-4 rounded-2xl text-neo-black text-sm sm:text-base font-semibold max-w-md"
+          >
+            Merancang dan membangun arsitektur AI workflow yang sesuai dengan
+            masalah yang ada secara cepat dan real-time.
+          </p>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="flex flex-wrap gap-3 mb-10 reveal">
+          <button
+            onclick="filterProjects('all')"
+            data-filter="all"
+            class="filter-btn neo-btn px-5 py-2.5 rounded-xl text-xs font-extrabold uppercase tracking-wider bg-neo-black text-neo-yellow cursor-pointer"
+          >
+            All Projects (04)
+          </button>
+          <button
+            onclick="filterProjects('ai')"
+            data-filter="ai"
+            class="filter-btn neo-btn px-5 py-2.5 rounded-xl text-xs font-extrabold uppercase tracking-wider bg-neo-white text-neo-black cursor-pointer"
+          >
+            AI Workflow &amp; Agents
+          </button>
+          <button
+            onclick="filterProjects('software')"
+            data-filter="software"
+            class="filter-btn neo-btn px-5 py-2.5 rounded-xl text-xs font-extrabold uppercase tracking-wider bg-neo-white text-neo-black cursor-pointer"
+          >
+            Software &amp; Web Apps
+          </button>
+        </div>
+
+        <!-- Modular Project Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+          <!-- PROJECT 1 -->
+          <article
+            data-category="software"
+            class="project-card neo-card rounded-3xl bg-neo-white overflow-hidden flex flex-col justify-between reveal"
+          >
+            <div>
+              <div
+                class="relative bg-neo-black p-6 sm:p-8 border-b-4 border-neo-black"
+              >
+                <div class="flex items-center justify-between mb-5">
+                  <span
+                    class="px-3 py-1 rounded-lg bg-neo-lime text-neo-black border-2 border-neo-black text-xs font-extrabold uppercase"
+                    >Web PLN ULP Leuwiliang</span
+                  >
+                  <span class="text-xs font-mono text-neo-yellow font-bold"
+                    >Sistem Informasi Monitoring Gardu Distribusi</span
+                  >
+                </div>
+                <!-- Foto Project SIMONAGA -->
+                <div
+                  class="relative bg-neutral-900 border-2 border-neo-lime rounded-2xl overflow-hidden"
+                >
+                  <img
+                    src="src/web pln.jpeg"
+                    onerror="
+                      this.src =
+                        'https://placehold.co/800x500/0A0A0A/B8FF2C?text=SIMONAGA'
+                    "
+                    alt="SIMONAGA - Sistem Monitoring Gardu Terdistribusi"
+                    loading="lazy"
+                    class="w-full h-auto block"
+                  />
+                </div>
+              </div>
+
+              <div class="p-6 sm:p-8">
+                <h3 class="font-display text-2xl font-bold text-neo-black mb-3">
+                  SIMONAGA — Sistem Monitoring Gardu Terdistribusi
+                </h3>
+
+                <div class="space-y-3 text-sm mb-6">
+                  <p>
+                    <span
+                      class="bg-neo-yellow px-1.5 py-0.5 border border-neo-black rounded font-extrabold"
+                      >Problem:</span
+                    >
+                    Tim lapangan masih mencatat data gardu, beban siang, beban
+                    malam, dan data trafo di Excel. Data tidak real time dan
+                    sering salah ketik. Selain itu, tidak ada pembatasan akses
+                    antara petugas, admin, dan supervisor, sehingga informasi
+                    terlalu terbuka dan berisiko disalahgunakan.
+                  </p>
+                  <p>
+                    <span
+                      class="bg-neo-lime px-1.5 py-0.5 border border-neo-black rounded font-extrabold"
+                      >Solution:</span
+                    >
+                    Membangun aplikasi web modern dan rapi dengan sistem hak
+                    akses berbasis peran (petugas, admin, supervisor) untuk
+                    menjaga keamanan data. Aplikasi ini juga mempermudah
+                    pencatatan dan pemantauan gardu secara real time.
+                  </p>
+                </div>
+
+                <div class="mb-4">
+                  <span
+                    class="font-mono text-xs font-bold uppercase text-neutral-600 block mb-2"
+                    >Key Features //</span
+                  >
+                  <div class="flex flex-wrap gap-2">
+                    <span
+                      class="text-xs bg-neo-bg border-2 border-neo-black px-2.5 py-1 rounded-lg font-bold"
+                      >Input Lapangan Real-Time</span
+                    >
+                    <span
+                      class="text-xs bg-neo-bg border-2 border-neo-black px-2.5 py-1 rounded-lg font-bold"
+                      >Role-Based Access (Petugas, Admin, Supervisor)</span
+                    >
+                    <span
+                      class="text-xs bg-neo-bg border-2 border-neo-black px-2.5 py-1 rounded-lg font-bold"
+                      >Validasi Input Otomatis Anti-Typo</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="px-6 sm:px-8 py-5 bg-neo-bg border-t-3 border-neo-black flex flex-col sm:flex-row sm:items-center justify-between gap-4"
+            >
+              <div>
+                <span
+                  class="font-mono text-[11px] font-bold uppercase text-neutral-600 block"
+                  >Business Impact</span
+                >
+                <span class="font-extrabold text-neo-black text-sm"
+                  >-80% Kesalahan Input &amp; Real-Time Update</span
+                >
+              </div>
+              <button
+                onclick="openProjectModal('omnilead')"
+                class="neo-btn bg-neo-yellow text-neo-black px-5 py-2.5 rounded-xl text-xs font-extrabold uppercase tracking-wider inline-flex items-center justify-center gap-2 cursor-pointer"
+              >
+                <span>Inspect Architecture</span>
+                <i class="fas fa-arrow-up-right-from-square"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- PROJECT 2 -->
+          <article
+            data-category="ai"
+            class="project-card neo-card rounded-3xl bg-neo-white overflow-hidden flex flex-col justify-between reveal"
+          >
+            <div>
+              <div
+                class="relative bg-neo-black p-6 sm:p-8 border-b-4 border-neo-black"
+              >
+                <div class="flex items-center justify-between mb-5">
+                  <span
+                    class="px-3 py-1 rounded-lg bg-neo-yellow text-neo-black border-2 border-neo-black text-xs font-extrabold uppercase"
+                    >Telegram AI Bot</span
+                  >
+                  <span class="text-xs font-mono text-neo-lime font-bold"
+                    >n8n • Telegram • Google Sheets</span
+                  >
+                </div>
+                <!-- Foto Project Bot Telegram -->
+                <div
+                  class="relative bg-neutral-900 border-2 border-neo-yellow rounded-2xl overflow-hidden"
+                >
+                  <img
+                    src="src/Bot Telegram Bertenaga AI.jfif"
+                    onerror="
+                      this.src =
+                        'https://placehold.co/800x500/0A0A0A/FFE600?text=Bot+Telegram+AI'
+                    "
+                    alt="Bot Telegram Bertenaga AI - Catatan dan Tugas ke Google Sheets"
+                    loading="lazy"
+                    class="w-full h-auto block"
+                  />
+                </div>
+              </div>
+
+              <div class="p-6 sm:p-8">
+                <h3 class="font-display text-2xl font-bold text-neo-black mb-3">
+                  Bot Telegram Bertenaga AI — Catatan &amp; Tugas ke Google
+                  Sheets
+                </h3>
+
+                <div class="space-y-3 text-sm mb-6">
+                  <p>
+                    <span
+                      class="bg-neo-yellow px-1.5 py-0.5 border border-neo-black rounded font-extrabold"
+                      >Problem:</span
+                    >
+                    Mencatat catatan belajar dan tugas ke Google Sheets satu per
+                    satu itu melelahkan: ganti tab, buka spreadsheet, lalu ketik
+                    manual. Akibatnya catatan sering tertunda atau tidak
+                    tercatat sama sekali.
+                  </p>
+                  <p>
+                    <span
+                      class="bg-neo-lime px-1.5 py-0.5 border border-neo-black rounded font-extrabold"
+                      >Solution:</span
+                    >
+                    Bot Telegram dengan Agen AI yang memahami pesan santai,
+                    menentukan apakah itu catatan atau tugas, lalu
+                    mengirimkannya otomatis ke Google Sheet yang tepat secara
+                    real-time.
+                  </p>
+                </div>
+
+                <div class="mb-4">
+                  <span
+                    class="font-mono text-xs font-bold uppercase text-neutral-600 block mb-2"
+                    >Key Features //</span
+                  >
+                  <div class="flex flex-wrap gap-2">
+                    <span
+                      class="text-xs bg-neo-bg border-2 border-neo-black px-2.5 py-1 rounded-lg font-bold"
+                      >Telegram Instant Capture</span
+                    >
+                    <span
+                      class="text-xs bg-neo-bg border-2 border-neo-black px-2.5 py-1 rounded-lg font-bold"
+                      >AI Intent Detection (Catatan vs Tugas)</span
+                    >
+                    <span
+                      class="text-xs bg-neo-bg border-2 border-neo-black px-2.5 py-1 rounded-lg font-bold"
+                      >Smart Routing ke Sheet Tujuan</span
+                    >
+                    <span
+                      class="text-xs bg-neo-bg border-2 border-neo-black px-2.5 py-1 rounded-lg font-bold"
+                      >Auto-Format Data Terstruktur</span
+                    >
+                    <span
+                      class="text-xs bg-neo-bg border-2 border-neo-black px-2.5 py-1 rounded-lg font-bold"
+                      >Memory &amp; Tools Bawaan Agen</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="px-6 sm:px-8 py-5 bg-neo-bg border-t-3 border-neo-black flex flex-col sm:flex-row sm:items-center justify-between gap-4"
+            >
+              <div>
+                <span
+                  class="font-mono text-[11px] font-bold uppercase text-neutral-600 block"
+                  >Business Impact</span
+                >
+                <span class="font-extrabold text-neo-black text-sm"
+                  >85% Faster Processing &amp; Zero Input Typo</span
+                >
+              </div>
+              <button
+                onclick="openProjectModal('docuparse')"
+                class="neo-btn bg-neo-lime text-neo-black px-5 py-2.5 rounded-xl text-xs font-extrabold uppercase tracking-wider inline-flex items-center justify-center gap-2 cursor-pointer"
+              >
+                <span>Inspect Architecture</span>
+                <i class="fas fa-arrow-up-right-from-square"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- PROJECT 3 -->
+          <article
+            data-category="ai"
+            class="project-card neo-card rounded-3xl bg-neo-white overflow-hidden flex flex-col justify-between reveal"
+          >
+            <div>
+              <div
+                class="relative bg-neo-black p-6 sm:p-8 border-b-4 border-neo-black"
+              >
+                <div class="flex items-center justify-between mb-5">
+                  <span
+                    class="px-3 py-1 rounded-lg bg-neo-cyan text-neo-black border-2 border-neo-black text-xs font-extrabold uppercase"
+                    >Gmail AI Agent</span
+                  >
+                  <span class="text-xs font-mono text-neo-cyan font-bold"
+                    >n8n • Gmail • Telegram</span
+                  >
+                </div>
+                <!-- Foto Project Agen Gmail -->
+                <div
+                  class="relative bg-neutral-900 border-2 border-neo-cyan rounded-2xl overflow-hidden"
+                >
+                  <img
+                    src="src/Agen Otomasi Gmail.jfif"
+                    onerror="
+                      this.src =
+                        'https://placehold.co/800x500/0A0A0A/22D3EE?text=Agen+Gmail'
+                    "
+                    alt="Agen Otomasi Gmail - Email Processing ke Google Sheets dan Telegram"
+                    loading="lazy"
+                    class="w-full h-auto block"
+                  />
+                </div>
+              </div>
+
+              <div class="p-6 sm:p-8">
+                <h3 class="font-display text-2xl font-bold text-neo-black mb-3">
+                  Agen Otomasi Gmail — Email Processing ke Google Sheets &amp;
+                  Telegram
+                </h3>
+
+                <div class="space-y-3 text-sm mb-6">
+                  <p>
+                    <span
+                      class="bg-neo-yellow px-1.5 py-0.5 border border-neo-black rounded font-extrabold"
+                      >Problem:</span
+                    >
+                    Email masuk menumpuk dan harus dibaca satu per satu, lalu
+                    dicatat manual ke spreadsheet. Informasi penting mudah
+                    terlewat, dan tim baru tahu belakangan.
+                  </p>
+                  <p>
+                    <span
+                      class="bg-neo-lime px-1.5 py-0.5 border border-neo-black rounded font-extrabold"
+                      >Solution:</span
+                    >
+                    Agen AI yang membaca setiap email masuk secara real-time,
+                    mengekstrak informasi kuncinya, mencatatnya ke Google
+                    Sheets, dan langsung mengirim notifikasi ke Telegram, tanpa
+                    kerja manual.
+                  </p>
+                </div>
+
+                <div class="mb-4">
+                  <span
+                    class="font-mono text-xs font-bold uppercase text-neutral-600 block mb-2"
+                    >Key Features //</span
+                  >
+                  <div class="flex flex-wrap gap-2">
+                    <span
+                      class="text-xs bg-neo-bg border-2 border-neo-black px-2.5 py-1 rounded-lg font-bold"
+                      >Real-Time Gmail Trigger</span
+                    >
+                    <span
+                      class="text-xs bg-neo-bg border-2 border-neo-black px-2.5 py-1 rounded-lg font-bold"
+                      >AI Email Extraction</span
+                    >
+                    <span
+                      class="text-xs bg-neo-bg border-2 border-neo-black px-2.5 py-1 rounded-lg font-bold"
+                      >Structured Data Formatting</span
+                    >
+                    <span
+                      class="text-xs bg-neo-bg border-2 border-neo-black px-2.5 py-1 rounded-lg font-bold"
+                      >Auto-Log ke Google Sheets</span
+                    >
+                    <span
+                      class="text-xs bg-neo-bg border-2 border-neo-black px-2.5 py-1 rounded-lg font-bold"
+                      >Instant Telegram Alert</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="px-6 sm:px-8 py-5 bg-neo-bg border-t-3 border-neo-black flex flex-col sm:flex-row sm:items-center justify-between gap-4"
+            >
+              <div>
+                <span
+                  class="font-mono text-[11px] font-bold uppercase text-neutral-600 block"
+                  >Business Impact</span
+                >
+                <span class="font-extrabold text-neo-black text-sm"
+                  >Real-time Email Alert &amp; Hemat 5+ Jam/Minggu</span
+                >
+              </div>
+              <button
+                onclick="openProjectModal('opspulse')"
+                class="neo-btn bg-neo-cyan text-neo-black px-5 py-2.5 rounded-xl text-xs font-extrabold uppercase tracking-wider inline-flex items-center justify-center gap-2 cursor-pointer"
+              >
+                <span>Inspect Architecture</span>
+                <i class="fas fa-arrow-up-right-from-square"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- PROJECT 4 -->
+          <article
+            data-category="ai"
+            class="project-card neo-card rounded-3xl bg-neo-white overflow-hidden flex flex-col justify-between reveal"
+          >
+            <div>
+              <div
+                class="relative bg-neo-black p-6 sm:p-8 border-b-4 border-neo-black"
+              >
+                <div class="flex items-center justify-between mb-5">
+                  <span
+                    class="px-3 py-1 rounded-lg bg-neo-pink text-neo-black border-2 border-neo-black text-xs font-extrabold uppercase"
+                    >Finance AI Agent</span
+                  >
+                  <span class="text-xs font-mono text-neo-pink font-bold"
+                    >n8n • Chat • Google Sheets</span
+                  >
+                </div>
+                <!-- Foto Project Agen Keuangan -->
+                <div
+                  class="relative bg-neutral-900 border-2 border-neo-pink rounded-2xl overflow-hidden"
+                >
+                  <img
+                    src="src/Agen Perekam Transaksi.jfif"
+                    onerror="
+                      this.src =
+                        'https://placehold.co/800x500/0A0A0A/FF85B3?text=Agen+Keuangan'
+                    "
+                    alt="Agen Perekam Transaksi - Personal Finance Logger via Chat"
+                    loading="lazy"
+                    class="w-full h-auto block"
+                  />
+                </div>
+              </div>
+
+              <div class="p-6 sm:p-8">
+                <h3 class="font-display text-2xl font-bold text-neo-black mb-3">
+                  Agen Perekam Transaksi — Personal Finance Logger via Chat
+                </h3>
+
+                <div class="space-y-3 text-sm mb-6">
+                  <p>
+                    <span
+                      class="bg-neo-yellow px-1.5 py-0.5 border border-neo-black rounded font-extrabold"
+                      >Problem:</span
+                    >
+                    Mencatat pemasukan dan pengeluaran harian di Google Sheets
+                    itu merepotkan: buka spreadsheet, isi kolom satu per satu,
+                    lalu coba mengingat kategori yang tepat. Akibatnya
+                    pencatatan sering tertunda atau terlewat.
+                  </p>
+                  <p>
+                    <span
+                      class="bg-neo-lime px-1.5 py-0.5 border border-neo-black rounded font-extrabold"
+                      >Solution:</span
+                    >
+                    Asisten pencatat keuangan berbasis chat. Cukup ketik kalimat
+                    biasa seperti “Terima 100k dari ibu” atau “Jajan camilan
+                    15rb”, dan AI langsung mengklasifikasikan serta menyimpannya
+                    ke Google Sheets tanpa perlu membuka spreadsheet.
+                  </p>
+                </div>
+
+                <div class="mb-4">
+                  <span
+                    class="font-mono text-xs font-bold uppercase text-neutral-600 block mb-2"
+                    >Key Features //</span
+                  >
+                  <div class="flex flex-wrap gap-2">
+                    <span
+                      class="text-xs bg-neo-bg border-2 border-neo-black px-2.5 py-1 rounded-lg font-bold"
+                      >Auto-Detect Pemasukan &amp; Pengeluaran</span
+                    >
+                    <span
+                      class="text-xs bg-neo-bg border-2 border-neo-black px-2.5 py-1 rounded-lg font-bold"
+                      >Auto-Kategori Transaksi</span
+                    >
+                    <span
+                      class="text-xs bg-neo-bg border-2 border-neo-black px-2.5 py-1 rounded-lg font-bold"
+                      >Pencatatan Jumlah &amp; Tanggal Otomatis</span
+                    >
+                    <span
+                      class="text-xs bg-neo-bg border-2 border-neo-black px-2.5 py-1 rounded-lg font-bold"
+                      >Sinkronisasi Langsung ke Google Sheets</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="px-6 sm:px-8 py-5 bg-neo-bg border-t-3 border-neo-black flex flex-col sm:flex-row sm:items-center justify-between gap-4"
+            >
+              <div>
+                <span
+                  class="font-mono text-[11px] font-bold uppercase text-neutral-600 block"
+                  >Business Impact</span
+                >
+                <span class="font-extrabold text-neo-black text-sm"
+                  >Pencatatan 5 Detik &amp; Zero Input Terlewat</span
+                >
+              </div>
+              <button
+                onclick="openProjectModal('brainvault')"
+                class="neo-btn bg-neo-pink text-neo-black px-5 py-2.5 rounded-xl text-xs font-extrabold uppercase tracking-wider inline-flex items-center justify-center gap-2 cursor-pointer"
+              >
+                <span>Inspect Architecture</span>
+                <i class="fas fa-arrow-up-right-from-square"></i>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         5. CASE STUDIES SECTION (Bright Yellow Grid + 4-Step Hard Cards)
+    ====================================================================== -->
+    <section
+      id="case-studies"
+      class="bg-grid-yellow py-16 sm:py-24 border-b-4 border-neo-black"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div
+          class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6 reveal"
+        >
+          <div>
+            <span
+              class="inline-block px-3 py-1 rounded-lg bg-neo-white border-2 border-neo-black font-mono text-xs font-bold uppercase mb-3 shadow-neo-sm"
+              >Deep-Dive Execution</span
+            >
+            <h2
+              class="font-display text-5xl sm:text-7xl font-bold text-neo-black uppercase tracking-tight"
+            >
+              CASE STUDIES
+            </h2>
+          </div>
+          <p
+            class="bg-neo-white border-3 border-neo-black shadow-neo p-4 rounded-2xl text-neo-black text-sm sm:text-base font-semibold max-w-md"
+          >
+            Bagaimana arsitektur otomasi dan kode yang tepat mengubah bottleneck
+            operasional menjadi keunggulan kompetitif yang terukur.
+          </p>
+        </div>
+
+        <!-- Featured Case Study Container -->
+        <div
+          class="bg-neo-white text-neo-black rounded-3xl border-4 border-neo-black p-6 sm:p-10 lg:p-12 shadow-neo-lg reveal"
+        >
+          <div
+            class="flex flex-wrap items-center justify-between gap-4 pb-6 mb-8 border-b-4 border-neo-black"
+          >
+            <div>
+              <span
+                class="px-3 py-1 rounded-lg bg-neo-pink border-2 border-neo-black text-neo-black text-xs font-extrabold uppercase tracking-wider shadow-neo-sm"
+                >Featured Case Study • B2B Logistics &amp; Distribution</span
+              >
+              <h3 class="font-display text-2xl sm:text-3xl font-bold mt-3">
+                Implementasi Workflow Otomatisasi Pengolahan Dokumen Berbasis AI
+                Agent Menggunakan n8n untuk Meningkatkan Efisiensi Pengarsipan
+                pada PT PLN (Persero)
+              </h3>
+            </div>
+            <div
+              class="bg-neo-lime border-3 border-neo-black shadow-neo-sm px-4 py-2.5 rounded-xl"
+            >
+              <span class="font-mono text-xs font-bold block"
+                >Timeline Eksekusi</span
+              >
+              <span class="font-display font-bold text-lg"
+                >2 Minggu (End-to-End)</span
+              >
+            </div>
+          </div>
+
+          <!-- 4-Step Framework: Problem → Solution → Workflow → Result -->
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Step 1: Problem -->
+            <div
+              class="p-6 rounded-2xl bg-neo-bg border-3 border-neo-black shadow-neo"
+            >
+              <div class="flex items-center justify-between mb-4">
+                <span
+                  class="px-2.5 py-1 rounded-lg bg-neo-yellow border-2 border-neo-black font-display font-bold text-lg"
+                  >01. PROBLEM</span
+                >
+                <i class="fas fa-triangle-exclamation text-xl"></i>
+              </div>
+              <p class="text-sm text-neutral-800 font-medium leading-relaxed">
+                Setiap layanan PLN (pasang baru, perubahan daya, migrasi)
+                menghasilkan banyak dokumen pelanggan. Di PT PLN (Persero) ULP
+                Leuwiliang, petugas masih membuka dokumen satu per satu, membaca
+                nama pelanggan, NIK, nomor pelanggan, ID pelanggan, nomor
+                registrasi, dan alamat, lalu mengetik ulang ke data pengarsipan.
+                Prosesnya lama dan rawan salah input karena faktor kelelahan dan
+                ketelitian manusia.
+              </p>
+            </div>
+
+            <!-- Step 2: Solution -->
+            <div
+              class="p-6 rounded-2xl bg-neo-bg border-3 border-neo-black shadow-neo"
+            >
+              <div class="flex items-center justify-between mb-4">
+                <span
+                  class="px-2.5 py-1 rounded-lg bg-neo-cyan border-2 border-neo-black font-display font-bold text-lg"
+                  >02. SOLUTION</span
+                >
+                <i class="fas fa-lightbulb text-xl"></i>
+              </div>
+              <p class="text-sm text-neutral-800 font-medium leading-relaxed">
+                Merancang
+                <strong
+                  >sistem otomatisasi pengolahan dokumen berbasis n8n, OCR, dan
+                  AI Agent.</strong
+                >
+                Sistem membaca teks dari dokumen hasil pindaian, mengenali jenis
+                dokumen, mengambil informasi penting secara otomatis, dan
+                menghasilkan data terstruktur yang siap disimpan ke media
+                pengarsipan. Hasilnya mempercepat input pengarsipan dan
+                meningkatkan ketepatan data.
+              </p>
+            </div>
+
+            <!-- Step 3: Workflow -->
+            <div
+              class="p-6 rounded-2xl bg-neo-black text-white border-3 border-neo-black shadow-neo-pink"
+            >
+              <div class="flex items-center justify-between mb-4">
+                <span
+                  class="px-2.5 py-1 rounded-lg bg-neo-pink text-neo-black border-2 border-neo-white font-display font-bold text-lg"
+                  >03. WORKFLOW</span
+                >
+                <i class="fas fa-network-wired text-neo-pink text-xl"></i>
+              </div>
+              <ul class="text-xs space-y-2.5 font-mono text-neutral-200">
+                <li class="flex items-start gap-2">
+                  <span class="text-neo-yellow font-bold">1→</span> Petugas
+                  mengunggah dokumen pelanggan hasil scan
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="text-neo-yellow font-bold">2→</span> Trigger n8n
+                  memulai workflow otomatis
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="text-neo-yellow font-bold">3→</span> OCR membaca
+                  teks dari dokumen
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="text-neo-yellow font-bold">4→</span> AI Agent
+                  mengenali jenis dokumen &amp; mengekstrak NIK, nama, ID
+                  pelanggan, no. registrasi, alamat
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="text-neo-yellow font-bold">5→</span> Data
+                  terstruktur otomatis tersimpan ke media pengarsipan
+                </li>
+              </ul>
+            </div>
+
+            <!-- Step 4: Result -->
+            <div
+              class="p-6 rounded-2xl bg-neo-lime text-neo-black border-3 border-neo-black shadow-neo flex flex-col justify-between"
+            >
+              <div>
+                <div class="flex items-center justify-between mb-4">
+                  <span
+                    class="px-2.5 py-1 rounded-lg bg-neo-white border-2 border-neo-black font-display font-bold text-lg"
+                    >04. RESULT</span
+                  >
+                  <i class="fas fa-chart-line text-xl"></i>
+                </div>
+                <div class="space-y-4">
+                  <div
+                    class="bg-neo-white p-3 rounded-xl border-2 border-neo-black"
+                  >
+                    <div class="font-display font-bold text-2xl sm:text-3xl">
+                      3M → 15S
+                    </div>
+                    <div class="text-xs font-bold">Waktu input per dokumen</div>
+                  </div>
+                  <div
+                    class="bg-neo-white p-3 rounded-xl border-2 border-neo-black"
+                  >
+                    <div class="font-display font-bold text-2xl sm:text-3xl">
+                      97.5%
+                    </div>
+                    <div class="text-xs font-bold">
+                      Akurasi ekstraksi data (NIK, nama, ID pelanggan, no.
+                      registrasi)
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="mt-4 pt-3 border-t-2 border-neo-black text-xs font-extrabold"
+              >
+                ⚡ Waktu input pengarsipan turun lebih dari 90%, tanpa ketik
+                ulang manual.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         6 & 7. SPLIT SECTION: "MY SERVICES" & "CLIENT TESTIMONIALS"
+    ====================================================================== -->
+    <section class="border-b-4 border-neo-black">
+      <div class="grid grid-cols-1 lg:grid-cols-12">
+        <!-- LEFT: MY SERVICES ("SERVICES" - Grid Paper Block with Colorful Cards) -->
+        <div
+          id="services"
+          class="lg:col-span-7 bg-grid-paper p-8 sm:p-12 lg:p-14 border-b-4 lg:border-b-0 lg:border-r-4 border-neo-black scroll-mt-24 reveal"
+        >
+          <div
+            class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-4"
+          >
+            <div>
+              <span
+                class="inline-block px-3 py-1 rounded-lg bg-neo-lime border-2 border-neo-black font-mono text-xs font-bold uppercase mb-2 shadow-neo-sm"
+                >Capabilities &amp; Solutions</span
+              >
+              <h2
+                class="font-display text-5xl sm:text-6xl font-bold text-neo-black uppercase tracking-tight"
+              >
+                MY SERVICES
+              </h2>
+            </div>
+            <p
+              class="text-xs sm:text-sm font-semibold text-neutral-800 max-w-xs bg-neo-white p-3 rounded-xl border-2 border-neo-black shadow-neo-sm"
+            >
+              Solusi modular untuk memangkas biaya operasional &amp; mempercepat
+              eksekusi bisnis.
+            </p>
+          </div>
+
+          <!-- 6 Neubrutalist Service Cards Grid -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <!-- Service 1 -->
+            <div
+              class="neo-card p-5 rounded-2xl bg-neo-white flex flex-col justify-between"
+            >
+              <div>
+                <div class="flex items-center justify-between mb-4">
+                  <span
+                    class="w-11 h-11 rounded-xl bg-neo-pink border-3 border-neo-black shadow-neo-sm text-neo-black flex items-center justify-center font-bold text-lg"
+                  >
+                    <i class="fas fa-diagram-project"></i>
+                  </span>
+                  <span
+                    class="px-2.5 py-1 rounded-lg bg-neo-yellow border-2 border-neo-black font-mono text-xs font-bold"
+                    >01</span
+                  >
+                </div>
+                <h3 class="font-display font-bold text-xl mb-2">
+                  AI Workflow Automation
+                </h3>
+                <p
+                  class="text-xs text-neutral-700 font-medium leading-relaxed mb-3"
+                >
+                  Menghubungkan CRM, email, spreadsheet, dan database Anda
+                  dengan pipeline otomatis berbasis n8n &amp; custom webhook.
+                </p>
+                <div
+                  class="inline-block px-2.5 py-1 rounded-lg bg-neo-lime/50 border border-neo-black text-xs font-bold text-neo-black mb-4"
+                >
+                  ✓ Hemat 15–30 jam admin/minggu
+                </div>
+              </div>
+              <button
+                onclick="selectServiceAndScroll('AI Workflow Automation')"
+                class="neo-btn w-full py-2.5 px-4 rounded-xl bg-neo-yellow text-neo-black text-xs font-extrabold uppercase tracking-wider text-center cursor-pointer"
+              >
+                Discuss Your Project
+              </button>
+            </div>
+
+            <!-- Service 2 -->
+            <div
+              class="neo-card p-5 rounded-2xl bg-neo-white flex flex-col justify-between"
+            >
+              <div>
+                <div class="flex items-center justify-between mb-4">
+                  <span
+                    class="w-11 h-11 rounded-xl bg-neo-lime border-3 border-neo-black shadow-neo-sm text-neo-black flex items-center justify-center font-bold text-lg"
+                  >
+                    <i class="fas fa-robot"></i>
+                  </span>
+                  <span
+                    class="px-2.5 py-1 rounded-lg bg-neo-pink border-2 border-neo-black font-mono text-xs font-bold"
+                    >02</span
+                  >
+                </div>
+                <h3 class="font-display font-bold text-xl mb-2">
+                  AI Agent Development
+                </h3>
+                <p
+                  class="text-xs text-neutral-700 font-medium leading-relaxed mb-3"
+                >
+                  Membangun asisten AI otonom yang dilatih dengan SOP dan
+                  knowledge base internal perusahaan Anda (RAG).
+                </p>
+                <div
+                  class="inline-block px-2.5 py-1 rounded-lg bg-neo-lime/50 border border-neo-black text-xs font-bold text-neo-black mb-4"
+                >
+                  ✓ Respon pelanggan &amp; riset 24/7
+                </div>
+              </div>
+              <button
+                onclick="selectServiceAndScroll('AI Agent Development')"
+                class="neo-btn w-full py-2.5 px-4 rounded-xl bg-neo-pink text-neo-black text-xs font-extrabold uppercase tracking-wider text-center cursor-pointer"
+              >
+                Discuss Your Project
+              </button>
+            </div>
+
+            <!-- Service 3 -->
+            <div
+              class="neo-card p-5 rounded-2xl bg-neo-white flex flex-col justify-between"
+            >
+              <div>
+                <div class="flex items-center justify-between mb-4">
+                  <span
+                    class="w-11 h-11 rounded-xl bg-neo-cyan border-3 border-neo-black shadow-neo-sm text-neo-black flex items-center justify-center font-bold text-lg"
+                  >
+                    <i class="fas fa-gears"></i>
+                  </span>
+                  <span
+                    class="px-2.5 py-1 rounded-lg bg-neo-lime border-2 border-neo-black font-mono text-xs font-bold"
+                    >03</span
+                  >
+                </div>
+                <h3 class="font-display font-bold text-xl mb-2">
+                  Business Process Automation
+                </h3>
+                <p
+                  class="text-xs text-neutral-700 font-medium leading-relaxed mb-3"
+                >
+                  Otomatisasi alur onboarding klien, pembuatan invoice, approval
+                  internal, hingga laporan keuangan berkala.
+                </p>
+                <div
+                  class="inline-block px-2.5 py-1 rounded-lg bg-neo-lime/50 border border-neo-black text-xs font-bold text-neo-black mb-4"
+                >
+                  ✓ Zero bottleneck &amp; akurasi 99.9%
+                </div>
+              </div>
+              <button
+                onclick="selectServiceAndScroll('Business Process Automation')"
+                class="neo-btn w-full py-2.5 px-4 rounded-xl bg-neo-lime text-neo-black text-xs font-extrabold uppercase tracking-wider text-center cursor-pointer"
+              >
+                Discuss Your Project
+              </button>
+            </div>
+
+            <!-- Service 4 -->
+            <div
+              class="neo-card p-5 rounded-2xl bg-neo-white flex flex-col justify-between"
+            >
+              <div>
+                <div class="flex items-center justify-between mb-4">
+                  <span
+                    class="w-11 h-11 rounded-xl bg-neo-yellow border-3 border-neo-black shadow-neo-sm text-neo-black flex items-center justify-center font-bold text-lg"
+                  >
+                    <i class="fas fa-file-invoice"></i>
+                  </span>
+                  <span
+                    class="px-2.5 py-1 rounded-lg bg-neo-cyan border-2 border-neo-black font-mono text-xs font-bold"
+                    >04</span
+                  >
+                </div>
+                <h3 class="font-display font-bold text-xl mb-2">
+                  Document Processing AI
+                </h3>
+                <p
+                  class="text-xs text-neutral-700 font-medium leading-relaxed mb-3"
+                >
+                  Ekstraksi otomatis data dari PDF, invoice, kontrak, dan struk
+                  ke format JSON/ERP menggunakan AI Vision &amp; OCR.
+                </p>
+                <div
+                  class="inline-block px-2.5 py-1 rounded-lg bg-neo-lime/50 border border-neo-black text-xs font-bold text-neo-black mb-4"
+                >
+                  ✓ Proses ribuan dokumen instan
+                </div>
+              </div>
+              <button
+                onclick="
+                  selectServiceAndScroll('Document Processing Automation')
+                "
+                class="neo-btn w-full py-2.5 px-4 rounded-xl bg-neo-cyan text-neo-black text-xs font-extrabold uppercase tracking-wider text-center cursor-pointer"
+              >
+                Discuss Your Project
+              </button>
+            </div>
+
+            <!-- Service 5 -->
+            <div
+              class="neo-card p-5 rounded-2xl bg-neo-white flex flex-col justify-between"
+            >
+              <div>
+                <div class="flex items-center justify-between mb-4">
+                  <span
+                    class="w-11 h-11 rounded-xl bg-neo-lime border-3 border-neo-black shadow-neo-sm text-neo-black flex items-center justify-center font-bold text-xl"
+                  >
+                    <i class="fab fa-whatsapp"></i>
+                  </span>
+                  <span
+                    class="px-2.5 py-1 rounded-lg bg-neo-yellow border-2 border-neo-black font-mono text-xs font-bold"
+                    >05</span
+                  >
+                </div>
+                <h3 class="font-display font-bold text-xl mb-2">
+                  Telegram &amp; WA Automation
+                </h3>
+                <p
+                  class="text-xs text-neutral-700 font-medium leading-relaxed mb-3"
+                >
+                  Bot cerdas untuk kualifikasi leads, booking jadwal, notifikasi
+                  real-time, dan customer support terintegrasi CRM.
+                </p>
+                <div
+                  class="inline-block px-2.5 py-1 rounded-lg bg-neo-lime/50 border border-neo-black text-xs font-bold text-neo-black mb-4"
+                >
+                  ✓ Konversi leads hingga 2.5x cepat
+                </div>
+              </div>
+              <button
+                onclick="
+                  selectServiceAndScroll('Telegram & WhatsApp Automation')
+                "
+                class="neo-btn w-full py-2.5 px-4 rounded-xl bg-neo-yellow text-neo-black text-xs font-extrabold uppercase tracking-wider text-center cursor-pointer"
+              >
+                Discuss Your Project
+              </button>
+            </div>
+
+            <!-- Service 6 -->
+            <div
+              class="neo-card p-5 rounded-2xl bg-neo-white flex flex-col justify-between"
+            >
+              <div>
+                <div class="flex items-center justify-between mb-4">
+                  <span
+                    class="w-11 h-11 rounded-xl bg-neo-pink border-3 border-neo-black shadow-neo-sm text-neo-black flex items-center justify-center font-bold text-lg"
+                  >
+                    <i class="fas fa-code"></i>
+                  </span>
+                  <span
+                    class="px-2.5 py-1 rounded-lg bg-neo-lime border-2 border-neo-black font-mono text-xs font-bold"
+                    >06</span
+                  >
+                </div>
+                <h3 class="font-display font-bold text-xl mb-2">
+                  Custom AI &amp; Web Apps
+                </h3>
+                <p
+                  class="text-xs text-neutral-700 font-medium leading-relaxed mb-3"
+                >
+                  Pengembangan dashboard internal, SaaS MVP, dan integrasi API
+                  khusus sesuai kebutuhan unik arsitektur bisnis Anda.
+                </p>
+                <div
+                  class="inline-block px-2.5 py-1 rounded-lg bg-neo-lime/50 border border-neo-black text-xs font-bold text-neo-black mb-4"
+                >
+                  ✓ Full code ownership &amp; scalable
+                </div>
+              </div>
+              <button
+                onclick="selectServiceAndScroll('Custom AI Solutions')"
+                class="neo-btn w-full py-2.5 px-4 rounded-xl bg-neo-pink text-neo-black text-xs font-extrabold uppercase tracking-wider text-center cursor-pointer"
+              >
+                Discuss Your Project
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT: CLIENT TESTIMONIALS (Grid Paper Block + Hard Shadow Cards) -->
+        <div
+          id="testimonials"
+          class="lg:col-span-5 bg-grid-paper p-8 sm:p-12 lg:p-14 flex flex-col justify-between reveal"
+        >
+          <div>
+            <div class="flex flex-col gap-3 mb-6">
+              <div>
+                <span
+                  class="inline-block px-3 py-1 rounded-lg bg-neo-pink border-2 border-neo-black font-mono text-xs font-bold uppercase mb-2 shadow-neo-sm"
+                  >Client &amp; Partner Feedback</span
+                >
+                <h2
+                  class="font-display text-4xl sm:text-5xl font-bold text-neo-black uppercase tracking-tight"
+                >
+                  TESTIMONIALS
+                </h2>
+              </div>
+              <!-- Transparent Notice Badge -->
+            </div>
+
+            <!-- Testimonial Cards Stack -->
+            <div class="space-y-6">
+              <!-- Testimonial Slot 1 -->
+              <div class="neo-card p-6 rounded-2xl bg-neo-white relative">
+                <div class="flex items-start justify-between gap-4 mb-4">
+                  <div class="flex items-center gap-3.5">
+                    <div
+                      class="w-12 h-12 rounded-xl bg-neo-pink overflow-hidden border-3 border-neo-black shadow-neo-sm shrink-0"
+                    >
+                      <img
+                        src="src/pln 2.webp"
+                        onerror="
+                          this.src =
+                            'https://placehold.co/96x96/FF85B3/0A0A0A?text=A'
+                        "
+                        alt="PLN ULP Leuwiliang"
+                        loading="lazy"
+                        class="w-full h-full object-cover"
+                      />
+                    </div>
+                    <div>
+                      <h4 class="font-extrabold text-base text-neo-black">
+                        PLN ULP Leuwiliang
+                      </h4>
+                    </div>
+                  </div>
+                  <span
+                    class="hidden sm:inline-block px-3 py-1 rounded-lg bg-neo-lime border-2 border-neo-black text-neo-black text-[11px] font-extrabold"
+                  >
+                    AI WORKFLOW
+                  </span>
+                </div>
+                <blockquote
+                  class="text-sm text-neutral-800 font-medium italic leading-relaxed bg-neo-bg p-4 rounded-xl border-2 border-neo-black"
+                >
+                  "Workflow otomatisasi yang dibangun sangat membantu petugas
+                  kami, apalagi di bagian arsip dokumen. Input manual
+                  pengarsipan jadi berkurang dan pencatatan data pelanggan
+                  menjadi jauh lebih cepat."
+                </blockquote>
+              </div>
+
+              <!-- Testimonial Slot 2 -->
+              <div class="neo-card p-6 rounded-2xl bg-neo-white relative">
+                <div class="flex items-start justify-between gap-4 mb-4">
+                  <div class="flex items-center gap-3.5">
+                    <div
+                      class="w-12 h-12 rounded-xl bg-neo-pink overflow-hidden border-3 border-neo-black shadow-neo-sm shrink-0"
+                    >
+                      <img
+                        src="src/pln 2.webp"
+                        onerror="
+                          this.src =
+                            'https://placehold.co/96x96/FF85B3/0A0A0A?text=A'
+                        "
+                        alt="PLN ULP Leuwiliang"
+                        loading="lazy"
+                        class="w-full h-full object-cover"
+                      />
+                    </div>
+                    <div>
+                      <h4 class="font-extrabold text-base text-neo-black">
+                        PLN ULP Leuwiliang
+                      </h4>
+                    </div>
+                  </div>
+                  <span
+                    class="hidden sm:inline-block px-3 py-1 rounded-lg bg-neo-yellow border-2 border-neo-black text-neo-black text-[11px] font-extrabold"
+                  >
+                    Custom Web &amp; API
+                  </span>
+                </div>
+                <blockquote
+                  class="text-sm text-neutral-800 font-medium italic leading-relaxed bg-neo-bg p-4 rounded-xl border-2 border-neo-black"
+                >
+                  "SIMONAGA sangat membantu petugas dalam melakukan monitoring
+                  gardu secara lebih efisien. Pencatatan yang sebelumnya
+                  dilakukan secara manual melalui Excel kini beralih ke sistem
+                  berbasis web, sehingga memudahkan petugas mengelola data
+                  pengukuran dan membantu supervisor memantau kondisi gardu
+                  serta mengidentifikasi potensi masalah dengan lebih cepat."
+                </blockquote>
+              </div>
+            </div>
+          </div>
+
+          <!-- Callout for New Collaborators -->
+          <div
+            class="mt-8 p-5 rounded-2xl bg-neo-yellow border-3 border-neo-black shadow-neo flex flex-col sm:flex-row items-center justify-between gap-4"
+          >
+            <span class="text-xs sm:text-sm font-extrabold text-neo-black">
+              Ingin menjadi studi kasus sukses berikutnya untuk bisnis Anda?
+            </span>
+            <a
+              href="#contact"
+              class="neo-btn shrink-0 px-5 py-2.5 rounded-xl bg-neo-black text-neo-lime text-xs font-extrabold uppercase tracking-wider"
+            >
+              Book Free Audit →
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         8. CONTACT & SERVICE INQUIRY SECTION (Bold Inputs & Hard Shadows)
+    ====================================================================== -->
+    <section id="contact" class="bg-grid-paper py-16 sm:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div
+          class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start"
+        >
+          <!-- Left Column: Direct Pitch & Direct Channels -->
+          <div class="lg:col-span-5 reveal">
+            <span
+              class="inline-block px-3 py-1 rounded-lg bg-neo-lime border-2 border-neo-black font-mono text-xs font-bold uppercase mb-3 shadow-neo-sm"
+              >Start Your Automation</span
+            >
+            <h2
+              class="font-display text-5xl sm:text-7xl font-bold text-neo-black leading-none mb-2"
+            >
+              LET'S BUILD
+            </h2>
+            <div
+              class="inline-block bg-neo-pink border-3 border-neo-black shadow-neo px-3 py-1 rounded-2xl font-display text-4xl sm:text-6xl font-bold text-neo-black leading-none mb-6 -rotate-1"
+            >
+              TOGETHER.
+            </div>
+
+            <p
+              class="text-neutral-800 font-medium text-base leading-relaxed mb-8"
+            >
+              Ceritakan alur kerja yang saat ini menyita waktu tim Anda atau
+              aplikasi custom yang ingin Anda bangun. Saya akan membalas dalam
+              <span
+                class="bg-neo-yellow px-1.5 py-0.5 border border-neo-black rounded font-extrabold"
+                >1x24 jam kerja</span
+              >
+              dengan rekomendasi solusi awal.
+            </p>
+
+            <!-- Direct Contact Links (sama dengan "Connect With Me") -->
+            <div class="space-y-4 mb-8">
+              <a
+                href="https://mail.google.com/mail/?view=cm&fs=1&to=auraansfa07@gmail.com&su=Inquiry%20Project"
+                target="_blank"
+                rel="noopener"
+                class="neo-btn flex items-center gap-4 p-4 rounded-2xl bg-neo-white group"
+              >
+                <div
+                  class="w-12 h-12 rounded-xl bg-neo-pink border-2 border-neo-black text-neo-black flex items-center justify-center shrink-0"
+                >
+                  <i class="fas fa-envelope text-lg"></i>
+                </div>
+                <div>
+                  <span
+                    class="font-mono text-xs font-bold uppercase text-neutral-600 block"
+                    >Direct Email</span
+                  >
+                  <span
+                    class="font-extrabold text-sm sm:text-base text-neo-black"
+                    >auraansfa07@gmail.com</span
+                  >
+                </div>
+              </a>
+
+              <a
+                href="https://www.linkedin.com/in/aura-nursyafa"
+                target="_blank"
+                rel="noopener"
+                class="neo-btn flex items-center gap-4 p-4 rounded-2xl bg-neo-white group"
+              >
+                <div
+                  class="w-12 h-12 rounded-xl bg-neo-cyan border-2 border-neo-black text-neo-black flex items-center justify-center shrink-0"
+                >
+                  <i class="fab fa-linkedin-in text-lg"></i>
+                </div>
+                <div>
+                  <span
+                    class="font-mono text-xs font-bold uppercase text-neutral-600 block"
+                    >LinkedIn Network</span
+                  >
+                  <span
+                    class="font-extrabold text-sm sm:text-base text-neo-black"
+                    >linkedin.com/in/aura-nursyafa</span
+                  >
+                </div>
+              </a>
+
+              <a
+                href="https://github.com/auraansfa"
+                target="_blank"
+                rel="noopener"
+                class="neo-btn flex items-center gap-4 p-4 rounded-2xl bg-neo-white group"
+              >
+                <div
+                  class="w-12 h-12 rounded-xl bg-neo-yellow border-2 border-neo-black text-neo-black flex items-center justify-center shrink-0"
+                >
+                  <i class="fab fa-github text-lg"></i>
+                </div>
+                <div>
+                  <span
+                    class="font-mono text-xs font-bold uppercase text-neutral-600 block"
+                    >Open Source &amp; Code</span
+                  >
+                  <span
+                    class="font-extrabold text-sm sm:text-base text-neo-black"
+                    >github.com/auraansfa</span
+                  >
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Neubrutalist Service Inquiry Form -->
+          <div
+            class="lg:col-span-7 bg-neo-white text-neo-black p-6 sm:p-10 rounded-3xl border-4 border-neo-black shadow-neo-lg reveal"
+          >
+            <div
+              class="flex flex-wrap items-center justify-between gap-2 mb-6 pb-4 border-b-4 border-neo-black"
+            >
+              <h3 class="font-display text-2xl sm:text-3xl font-bold">
+                Project &amp; Automation Inquiry
+              </h3>
+              <span
+                class="px-3 py-1 rounded-lg bg-neo-lime border-2 border-neo-black font-mono text-xs font-bold"
+                >Free Consultation</span
+              >
+            </div>
+
+            <form id="inquiry-form" class="space-y-5">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <!-- Nama -->
+                <div>
+                  <label
+                    for="client-name"
+                    class="block font-mono text-xs font-bold uppercase text-neo-black mb-2"
+                    >Nama Lengkap *</label
+                  >
+                  <input
+                    type="text"
+                    id="client-name"
+                    name="name"
+                    required
+                    placeholder="Contoh: Budi Santoso"
+                    class="w-full px-4 py-3.5 rounded-xl bg-neo-bg border-3 border-neo-black shadow-neo-sm text-neo-black font-semibold placeholder-neutral-500 focus:outline-none focus:bg-neo-yellow/20 transition-colors text-sm"
+                  />
+                </div>
+
+                <!-- Email -->
+                <div>
+                  <label
+                    for="client-email"
+                    class="block font-mono text-xs font-bold uppercase text-neo-black mb-2"
+                    >Email Bisnis *</label
+                  >
+                  <input
+                    type="email"
+                    id="client-email"
+                    name="email"
+                    required
+                    placeholder="budi@perusahaan.com"
+                    class="w-full px-4 py-3.5 rounded-xl bg-neo-bg border-3 border-neo-black shadow-neo-sm text-neo-black font-semibold placeholder-neutral-500 focus:outline-none focus:bg-neo-yellow/20 transition-colors text-sm"
+                  />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <!-- Nama Bisnis -->
+                <div>
+                  <label
+                    for="business-name"
+                    class="block font-mono text-xs font-bold uppercase text-neo-black mb-2"
+                    >Nama Bisnis / Perusahaan *</label
+                  >
+                  <input
+                    type="text"
+                    id="business-name"
+                    name="business"
+                    required
+                    placeholder="Contoh: PT Budi"
+                    class="w-full px-4 py-3.5 rounded-xl bg-neo-bg border-3 border-neo-black shadow-neo-sm text-neo-black font-semibold placeholder-neutral-500 focus:outline-none focus:bg-neo-yellow/20 transition-colors text-sm"
+                  />
+                </div>
+
+                <!-- Layanan yang dibutuhkan (pilih dari daftar ATAU tulis sendiri lewat "Lainnya") -->
+                <div>
+                  <label
+                    for="service-needed"
+                    class="block font-mono text-xs font-bold uppercase text-neo-black mb-2"
+                    >Layanan yang Dibutuhkan *</label
+                  >
+                  <select
+                    id="service-needed"
+                    name="service"
+                    required
+                    class="w-full px-4 py-3.5 rounded-xl bg-neo-bg border-3 border-neo-black shadow-neo-sm text-neo-black font-bold focus:outline-none focus:bg-neo-yellow/20 transition-colors text-sm"
+                  >
+                    <option value="AI Workflow Automation">
+                      AI Workflow Automation
+                    </option>
+                    <option value="AI Agent Development">
+                      AI Agent Development
+                    </option>
+                    <option value="Business Process Automation">
+                      Business Process Automation
+                    </option>
+                    <option value="Document Processing Automation">
+                      Document Processing Automation
+                    </option>
+                    <option value="Telegram & WhatsApp Automation">
+                      Telegram &amp; WhatsApp Automation
+                    </option>
+                    <option value="Custom AI Solutions">
+                      Custom AI Solutions &amp; Web App
+                    </option>
+                    <option value="Lainnya" data-other="true">Lainnya</option>
+                  </select>
+
+                  <!-- Input custom: muncul hanya saat "Lainnya" dipilih -->
+                  <div id="service-other-wrap" class="hidden mt-3">
+                    <label
+                      for="service-other"
+                      class="block font-mono text-xs font-bold uppercase text-neo-black mb-2"
+                      >Tulis Layanan yang Dibutuhkan *</label
+                    >
+                    <input
+                      type="text"
+                      id="service-other"
+                      name="service_other"
+                      maxlength="120"
+                      placeholder="Contoh: Integrasi API Payment Gateway"
+                      class="w-full px-4 py-3.5 rounded-xl bg-neo-bg border-3 border-neo-black shadow-neo-sm text-neo-black font-semibold placeholder-neutral-500 focus:outline-none focus:bg-neo-yellow/20 transition-colors text-sm"
+                    />
+                  </div>
+                </div>
+              </div>
+
+              <!-- Deskripsi Masalah Bisnis -->
+              <div>
+                <label
+                  for="problem-desc"
+                  class="block font-mono text-xs font-bold uppercase text-neo-black mb-2"
+                  >Deskripsi Masalah Bisnis atau Target Proyek *</label
+                >
+                <textarea
+                  id="problem-desc"
+                  name="problem"
+                  rows="4"
+                  required
+                  placeholder="Jelaskan proses manual yang ingin diotomatisasi, tools yang saat ini digunakan (misal: WhatsApp, Google Sheets, CRM), atau fitur aplikasi yang ingin dibuat..."
+                  class="w-full px-4 py-3.5 rounded-xl bg-neo-bg border-3 border-neo-black shadow-neo-sm text-neo-black font-semibold placeholder-neutral-500 focus:outline-none focus:bg-neo-yellow/20 transition-colors text-sm"
+                ></textarea>
+              </div>
+
+              <!-- Submit CTA -->
+              <button
+                type="submit"
+                class="neo-btn w-full py-4 px-6 rounded-2xl bg-neo-lime text-neo-black font-extrabold text-sm sm:text-base uppercase tracking-wider flex items-center justify-center gap-3 cursor-pointer"
+              >
+                <span>Let's Build Something Together</span>
+                <i class="fas fa-paper-plane"></i>
+              </button>
+            </form>
+
+            <!-- Interactive Form Confirmation Box (Replaces alert()) -->
+            <div
+              id="form-feedback"
+              class="hidden mt-6 p-6 rounded-2xl bg-neo-lime border-3 border-neo-black shadow-neo text-neo-black"
+            >
+              <div class="flex items-start gap-3">
+                <i
+                  class="fas fa-circle-check text-neo-black text-2xl mt-0.5"
+                ></i>
+                <div>
+                  <h4 class="font-display font-bold text-xl">
+                    Inquiry Berhasil Diterima!
+                  </h4>
+                  <p
+                    id="feedback-text"
+                    class="text-xs sm:text-sm font-semibold mt-1 leading-relaxed"
+                  ></p>
+                  <button
+                    type="button"
+                    onclick="resetInquiryForm()"
+                    class="neo-btn mt-4 px-4 py-2 rounded-xl bg-neo-white text-xs font-extrabold uppercase tracking-wider cursor-pointer"
+                  >
+                    Kirim Inquiry Lainnya
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         FOOTER
+    ====================================================================== -->
+    <footer class="bg-neo-black text-white border-t-4 border-neo-black py-12">
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6"
+      >
+        <div class="flex items-center gap-3">
+          <span
+            class="w-10 h-10 bg-neo-pink text-neo-black border-2 border-neo-white font-display font-bold text-2xl flex items-center justify-center rounded-lg"
+            >A</span
+          >
+          <div>
+            <span
+              class="font-display font-bold tracking-tight uppercase block text-base"
+              >Aura Nursyafa</span
+            >
+            <span class="text-xs font-mono text-neo-lime"
+              >Software Engineer &amp; AI Automation Specialist</span
+            >
+          </div>
+        </div>
+
+        <div
+          class="flex flex-wrap justify-center gap-6 text-xs font-extrabold uppercase tracking-wider text-neutral-300"
+        >
+          <a href="#work" class="hover:text-neo-yellow transition-colors"
+            >Work</a
+          >
+          <a href="#services" class="hover:text-neo-lime transition-colors"
+            >Services</a
+          >
+          <a href="#case-studies" class="hover:text-neo-cyan transition-colors"
+            >Case Studies</a
+          >
+          <a href="#testimonials" class="hover:text-neo-pink transition-colors"
+            >Testimonials</a
+          >
+          <a href="#about" class="hover:text-neo-yellow transition-colors"
+            >About</a
+          >
+        </div>
+
+        <div class="text-xs font-mono text-neutral-400">
+          &copy; 2026 Aura Nursyafa.
+        </div>
+      </div>
+    </footer>
+
+    <!-- =====================================================================
+         PROJECT ARCHITECTURE MODAL (Neubrutalist Inspector)
+    ====================================================================== -->
+    <div
+      id="project-modal"
+      class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-xs p-4"
+    >
+      <div
+        class="bg-neo-white text-neo-black rounded-3xl border-4 border-neo-black max-w-2xl w-full p-6 sm:p-8 shadow-neo-lg relative max-h-[90vh] overflow-y-auto"
+      >
+        <button
+          onclick="closeProjectModal()"
+          aria-label="Close Modal"
+          class="neo-btn absolute top-5 right-5 w-10 h-10 rounded-xl bg-neo-pink text-neo-black flex items-center justify-center cursor-pointer"
+        >
+          <i class="fas fa-times text-lg"></i>
+        </button>
+
+        <span
+          id="modal-tag"
+          class="inline-block px-3 py-1 rounded-lg bg-neo-yellow border-2 border-neo-black text-neo-black text-xs font-extrabold uppercase mb-3 shadow-neo-sm"
+          >Architecture Overview</span
+        >
+        <h3
+          id="modal-title"
+          class="font-display text-2xl sm:text-3xl font-bold mb-4"
+        >
+          Project Title
+        </h3>
+
+        <div class="space-y-4 text-sm text-neo-black">
+          <div
+            class="p-4 rounded-2xl bg-neo-bg border-3 border-neo-black shadow-neo-sm"
+          >
+            <span
+              class="font-mono text-xs font-bold uppercase text-neo-black block mb-1"
+              >Technical Architecture &amp; Data Flow //</span
+            >
+            <p id="modal-arch" class="font-medium leading-relaxed"></p>
+          </div>
+
+          <div>
+            <span
+              class="font-mono text-xs font-bold uppercase text-neo-black block mb-2"
+              >Technology Stack //</span
+            >
+            <div id="modal-stack" class="flex flex-wrap gap-2"></div>
+          </div>
+
+          <div
+            class="p-4 rounded-2xl bg-neo-lime border-3 border-neo-black shadow-neo-sm"
+          >
+            <span
+              class="font-mono text-xs font-bold uppercase text-neo-black block mb-1"
+              >Verified Business Result //</span
+            >
+            <p id="modal-impact" class="font-extrabold"></p>
+          </div>
+        </div>
+
+        <div
+          class="mt-6 pt-4 border-t-3 border-neo-black flex flex-col sm:flex-row justify-end gap-3"
+        >
+          <button
+            onclick="closeProjectModal()"
+            class="neo-btn px-5 py-2.5 rounded-xl bg-neo-white text-xs font-extrabold uppercase tracking-wider cursor-pointer"
+          >
+            Tutup
+          </button>
+          <a
+            href="#contact"
+            onclick="closeProjectModal()"
+            class="neo-btn px-5 py-2.5 rounded-xl bg-neo-pink text-neo-black text-xs font-extrabold uppercase tracking-wider text-center"
+          >
+            Bangun Sistem Serupa →
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- =====================================================================
+         INTERACTIVE SCRIPTS
+    ====================================================================== -->
+    <script src="js/main.js"></script>
+    <script src="js/i18n.js"></script>
+    <script src="js/contact.js"></script>
+    <script src="js/chatbot.js"></script>
+
+    <!-- Layanan "Lainnya": tampilkan input custom & kirim teks yang diketik sebagai nilai layanan -->
+    <script>
+      (function () {
+        var select = document.getElementById("service-needed");
+        var wrap = document.getElementById("service-other-wrap");
+        var input = document.getElementById("service-other");
+        var form = document.getElementById("inquiry-form");
+        if (!select || !wrap || !input) return;
+
+        var otherOpt = select.querySelector("option[data-other]");
+        if (!otherOpt) return;
+
+        function syncValue() {
+          // Nilai option "Lainnya" diganti dengan teks yang diketik,
+          // sehingga select.value otomatis berisi layanan custom saat form dikirim.
+          otherOpt.value = input.value.trim() || "Lainnya";
+        }
+
+        function syncVisibility() {
+          var isOther = select.options[select.selectedIndex] === otherOpt;
+          wrap.classList.toggle("hidden", !isOther);
+          input.required = isOther;
+          syncValue();
+          return isOther;
+        }
+
+        select.addEventListener("change", function () {
+          if (syncVisibility()) input.focus();
+        });
+        input.addEventListener("input", syncValue);
+
+        // Setelah form di-reset, kembalikan tampilan seperti awal
+        if (form) {
+          form.addEventListener("reset", function () {
+            setTimeout(function () {
+              input.value = "";
+              syncVisibility();
+            }, 0);
+          });
+        }
+
+        // Tombol "Discuss Your Project" mengubah select lewat JS (tanpa event change)
+        document
+          .querySelectorAll('[onclick*="selectServiceAndScroll"]')
+          .forEach(function (btn) {
+            btn.addEventListener("click", function () {
+              setTimeout(syncVisibility, 0);
+            });
+          });
+
+        syncVisibility();
+      })();
+    </script>
+  </body>
+</html>
